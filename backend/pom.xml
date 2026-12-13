@@ -17,6 +17,7 @@
   <modules>
     <module>identity</module>
     <module>catalog</module>
+    <module>inventory</module>
   </modules>
 
   <properties>
