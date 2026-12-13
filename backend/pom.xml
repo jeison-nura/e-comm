@@ -19,6 +19,7 @@
     <module>catalog</module>
     <module>inventory</module>
     <module>orders</module>
+    <module>ecommerce-app</module>
   </modules>
 
   <properties>

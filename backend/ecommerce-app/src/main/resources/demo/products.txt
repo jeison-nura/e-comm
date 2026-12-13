@@ -1,0 +1,13 @@
+Taza de cerámica artesanal|cocina|12.50|40|Taza de 350 ml esmaltada a mano, apta para microondas y lavavajillas.
+Cafetera de prensa francesa|cocina|28.90|18|Cafetera de vidrio de 1 litro con filtro de acero inoxidable.
+Juego de cuchillos de chef|cocina|54.00|9|Tres cuchillos de acero forjado con soporte de madera.
+Lámpara de escritorio LED|oficina|39.90|25|Luz regulable en tres tonos con brazo articulado.
+Cuaderno de tapa dura|oficina|8.75|120|192 páginas punteadas de papel de 100 g.
+Organizador de escritorio en bambú|oficina|22.00|3|Cinco compartimentos para lápices, notas y el teléfono.
+Manta de algodón tejida|hogar|34.50|15|Manta de 130 por 170 cm, suave y lavable.
+Maceta de barro con plato|hogar|14.20|32|Maceta de 18 cm con drenaje y plato a juego.
+Vela aromática de lavanda|hogar|11.00|0|Cera de soya, unas 40 horas de duración.
+Audífonos inalámbricos|tecnología|69.90|12|Cancelación de ruido y 30 horas de batería.
+Teclado mecánico compacto|tecnología|82.00|7|Distribución en español, interruptores silenciosos y conexión USB-C.
+Botella térmica de acero|deporte|19.90|60|750 ml, mantiene el frío 24 horas y el calor 12.
+Tapete de yoga antideslizante|deporte|26.00|21|6 mm de grosor con correa para transportarlo.
