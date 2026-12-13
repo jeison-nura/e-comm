@@ -15,6 +15,7 @@
   <description>E-commerce modular monolith (Clean Architecture + DDD)</description>
 
   <modules>
+    <module>identity</module>
   </modules>
 
   <properties>
