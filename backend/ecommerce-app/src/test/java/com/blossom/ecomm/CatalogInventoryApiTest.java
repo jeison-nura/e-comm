@@ -74,6 +74,10 @@ class CatalogInventoryApiTest extends IntegrationTestSupport {
     mvc.perform(get("/api/products/{id}", id)).andExpect(status().isNotFound());
     mvc.perform(as(admin, get("/api/admin/products/{id}", id)))
         .andExpect(jsonPath("$.active").value(false));
+    mvc.perform(as(admin, get("/api/admin/products").param("name", "Lamp 2")))
+        .andExpect(jsonPath("$.content[?(@.id == '" + id + "')].active").value(false));
+    mvc.perform(get("/api/admin/products")).andExpect(status().isUnauthorized());
+    mvc.perform(as(customerToken(), get("/api/admin/products"))).andExpect(status().isForbidden());
   }
 
   @Test
